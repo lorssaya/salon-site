@@ -663,7 +663,7 @@ small {
   flex-direction: column;
   gap: 100px;
   text-align: center;
-  padding: 40px;
+  padding-top: 40px;
 }
 
 .value_text p {
@@ -677,6 +677,13 @@ small {
   overflow: hidden;
   margin: 0 auto;
 }
+
+@media screen and (max-width: 768px) {
+  .slider {
+    width: calc(100% - 80px);
+  }
+}
+
 
 .slides {
   display: flex;
@@ -1143,13 +1150,13 @@ nav.local a {
   }
 
   .circle {
-    width: 140px;
-    height: 140px;
-    font-size: 80%;
+    width: 100px;
+    height: 100px;
+    font-size: 70%;
   }
 
   .on {
-    margin-left: -40px;
+    margin-left: -30px;
   }
 
   .message {
