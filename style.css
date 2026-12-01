@@ -280,8 +280,6 @@ h1 img {
   line-height: 1.6;
 }
 
-
-
 .about_img {
   display: flex;
   justify-content: center;
@@ -294,16 +292,31 @@ h1 img {
   height: auto;
 }
 
-.about .hero_button {
+.hero_button {
+  position: relative;
   width: 240px;
   display: inline-block;
   text-decoration: none;
   border: 1px solid #b8ab9e;
+  border-left: 5px solid #9783a1;
   padding: 12px 26px;
   margin: 24px 0;
   font-size: 14px;
   letter-spacing: 0.08em;
   transition: all 0.3s ease;
+  
+}
+
+.hero_button::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 20px;
+  width: 7px;
+  height: 7px;
+  border-top: 1px solid #7d746b;
+  border-right: 1px solid #7d746b;
+  transform: translateY(-50%) rotate(45deg);
 }
 
 .hero_buttons {
@@ -647,6 +660,7 @@ small {
 .value {
   text-align: center;
 }
+
 .value h2,
 .message h2,
 .profile h2 {
@@ -678,13 +692,6 @@ small {
   margin: 0 auto;
 }
 
-@media screen and (max-width: 768px) {
-  .slider {
-    width: calc(100% - 80px);
-  }
-}
-
-
 .slides {
   display: flex;
   transition: transform 0.8s ease;
@@ -693,10 +700,11 @@ small {
 
 .slides img {
   flex: 0 0 100%;
-  width: 80%;
-  aspect-ratio: 3 / 2;
+  width: 100%;
   object-fit: cover;
   display: block;
+  padding: 0 40px;
+  box-sizing: border-box;
 }
 
 .dots {
