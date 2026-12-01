@@ -660,7 +660,6 @@ small {
 .value {
   text-align: center;
 }
-
 .value h2,
 .message h2,
 .profile h2 {
@@ -683,31 +682,39 @@ small {
 .value_text p {
   line-height: 1.8;
 }
+
 .slider {
   position: relative;
   width: 480px;
   max-width: 100%;
-  margin: 0 auto;
   overflow: hidden;
+  margin: 0 auto;
 }
 
-/* 写真が動く範囲 */
+@media screen and (max-width: 768px) {
+  .slider {
+    width: calc(100% - 80px);
+  }
+}
+
+
 .slides {
   display: flex;
-  width: calc(100% - 80px);
-  margin: 0 auto;
-  overflow: hidden;
   transition: transform 0.8s ease;
   touch-action: pan-y;
 }
 
-/* 写真 */
 .slides img {
   flex: 0 0 100%;
-  width: 100%;
-  aspect-ratio: 4 / 3;
+  width: 80%;
+  aspect-ratio: 3 / 2;
   object-fit: cover;
   display: block;
+}
+
+.slides_text {
+  font-size: 90%;
+  color: #8b7d72;
 }
 
 .dots {
