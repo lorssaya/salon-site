@@ -1201,6 +1201,10 @@ nav.local a {
   flex-direction: column;
 }
 
+  .profile_detail {
+    width: 280px;
+  }
+
 .profile_inner img {
   width: 280px;
   padding: 0;
