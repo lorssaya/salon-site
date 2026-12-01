@@ -637,7 +637,7 @@ small {
 .circle {
   width: 160px;
   height: 160px;
-  border: 1px solid #7d746b;
+  border: 1px solid #a89b92;
   border-radius: 50%;
   background: transparent;
   flex-shrink: 0;
@@ -714,7 +714,7 @@ small {
 
 .slides_text {
   font-size: 90%;
-  color: #8b7d72;
+  color: #6e5e4f;
 }
 
 .dots {
@@ -765,12 +765,14 @@ small {
   display: flex;
   gap: 40px;
   justify-content: center;
+  line-height: 1.8;
 }
 
 .profile_detail {
   width: 310px;
   margin: 0 auto;
   text-align: left;
+  padding-top: 40px;
 }
 
 .profile img {
@@ -854,24 +856,25 @@ small {
 }
 
 .faq {
-  padding: 0 32px 64px;
+  padding: 24px 32px;
 }
 
-.faq_h2 {
+.faq p {
+  text-align: center;
+}
+
+.faq h2 {
+  text-align: center;
+  font-size: 24px;
   font-family: "Kulim Park", sans-serif;
   letter-spacing: 0.3em;
-  text-align: center;
-  font-weight: 600;
 }
+
 
 .faq_category {
   max-width: 700px;
   margin: 0 auto;
-}
-
-.faq_sub {
-  text-align: center;
-  padding-bottom: 40px;
+  padding-top: 40px;
 }
 
 .faq_footer {
@@ -1212,10 +1215,6 @@ nav.local a {
 }
 
 /* ここからFAQ */
-
-.faq h2 {
-   font-size: 1.2rem;
-}
 
 .faq,
 .faq p {
