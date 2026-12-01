@@ -743,20 +743,21 @@ small {
 
 
 /* ----------------オーナー挨拶・プロフィール */
-.message,
-.profile {
+.message {
   text-align: center;
   padding: 40px 0 56px 0;
   line-height: 1.8;
 }
 
 .profile {
+  text-align: center;
   padding: 56px 0 56px 0;
   background-color: #fff;
 }
 
 .message h2,
 .profile h2 {
+  text-align: center;
   padding-bottom: 56px;
 }
 
