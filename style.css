@@ -683,28 +683,31 @@ small {
 .value_text p {
   line-height: 1.8;
 }
-
 .slider {
   position: relative;
   width: 480px;
   max-width: 100%;
-  overflow: hidden;
   margin: 0 auto;
+  overflow: hidden;
 }
 
+/* 写真が動く範囲 */
 .slides {
   display: flex;
+  width: calc(100% - 80px);
+  margin: 0 auto;
+  overflow: hidden;
   transition: transform 0.8s ease;
   touch-action: pan-y;
 }
 
+/* 写真 */
 .slides img {
   flex: 0 0 100%;
   width: 100%;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
   display: block;
-  padding: 0 40px;
-  box-sizing: border-box;
 }
 
 .dots {
