@@ -674,7 +674,7 @@ small {
 .value_text {
   display: flex;
   flex-direction: column;
-  gap: 100px;
+  gap: 80px;
   text-align: center;
   padding-top: 40px;
 }
